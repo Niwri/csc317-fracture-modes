@@ -9,5 +9,15 @@ void vertex_triangle_adjacency(
   ////////////////////////////////////////////////////////////////////////////
   // Add your code here:
   ////////////////////////////////////////////////////////////////////////////
+  for(int i = 0; i < F.rows(); i++) {
+    for(int j = 0; j < F.cols(); j++) {
+      for(int k = 0; k < F.cols(); k++) {
+        if(j == k)
+          continue;
+        
+        VF[F(i, j)].push_back(F(i, k));
+      }
+    }
+  }
 }
 
